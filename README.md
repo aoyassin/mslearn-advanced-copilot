@@ -11,6 +11,31 @@ Gain more practical experience by using this repository that contains a Python W
 1. Enable your [GitHub Copilot service](https://github.com/github-copilot/signup)
 1. Open [this repository with Codespaces](https://codespaces.new/MicrosoftDocs/mslearn-copilot-codespaces-python)
 
+## Quick Start
+
+### Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### Run the API
+
+```bash
+uvicorn main:app --reload
+```
+
+The application runs at `http://127.0.0.1:8000`.
+
+- Interactive docs: `http://127.0.0.1:8000/docs`
+- Alternative docs: `http://127.0.0.1:8000/redoc`
+
+### Run tests
+
+```bash
+pytest test_main.py
+```
+
 ## 💪🏽 Exercise
 The current API is not exposing country/{country} which needs to be implemented to list cities. The route should allow only GET HTTP requests with a JSON response providing information from the historical high and low for that country, city, and given month.
 
@@ -52,7 +77,8 @@ It should give you another solution. Keep trying until you achieve the desired r
 ### 🐍 Step 3: Use an agent to write the project
 During this step we will be using an agent (workspace) to write the project documentation on how to run this project. In the GitHub Copilot Chat, we will try the following prompt:
 
-`> @workspace help me to use an agent to write the project documentation on how to run it .`
+`> @workspace help me to use an agent
+ to write the project documentation on how to run it .`
 
 Finally, verify the new endpoint is working by trying it out by going to the `/docs` endpoint and confirming that the endpoint shows up.
 
